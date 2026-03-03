@@ -1,0 +1,177 @@
+body{
+    margin: 0;
+    font-family: 'Comic Sans MS', cursive;
+    background: #ffd6e8;
+    text-align: center;
+}
+
+.page{
+    display: none;
+    padding: 40px;
+}
+
+.page.active{
+    display: block;
+}
+
+#page1{
+    margin-top: 80px;
+}
+
+h1{
+    color: red;
+}
+
+.btn{
+    padding: 15px 30px;
+    margin: 10px;
+    border: 2px solid #f94402a7;
+    border-radius: 30px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.yes{
+    background: #ff6b35a7;
+    color: #fff;
+}
+.no{
+    background: #ff6b35a7;
+    color: #fff;
+}
+
+.error{
+    color: red;
+    margin-top: 10px;
+}
+
+.small{
+    font-size: 14px;
+    color: #555;
+}
+
+.gifts{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.gift{
+    background: #ff6b35a7;
+    padding: 40px;
+    border-radius: 20px;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#page3{
+    height: 100vh;
+    overflow: auto;
+}
+
+.rose-container{
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   margin: 20px 0 30px;
+}
+
+.rose-container img{
+    width: 220px;
+    max-width: 80%;
+    height: auto;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.scroll-text{
+    margin-bottom: 40px;
+    color: #555;
+}
+
+.message-box{
+    background: #fff0f5;
+    margin: 20px auto;
+    padding: 15px;
+    border-radius: 15px;
+    width: 80%;
+    max-width: 400px;
+}
+
+.love-bg{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: -1;
+}
+
+.love-bg span{
+   position: absolute;
+   font-size: 24px;
+   opacity: 0.7;
+}
+
+.love-bg span:nth-child(1) { top: 10%; left: 10%; }
+.love-bg span:nth-child(2) { top: 30%; left: 70%; }
+.love-bg span:nth-child(3) { top: 55%; left: 20%; }
+.love-bg span:nth-child(4) { top: 75%; left: 60%; }
+.love-bg span:nth-child(5) { top: 20%; left: 45%; }
+.love-bg span:nth-child(6) { top: 85%; left: 30%; }
+
+.love-btn{
+    margin: 30px auto;
+    font-size: 50px;
+    cursor: pointer;
+}
+
+.love-btn p{
+    font-size: 14px;
+    margin-top: -10px;
+    color: #e63973;
+    font-weight: bold;
+    
+}
+
+.letter-overlay{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.5);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.letter-box{
+    background: #fff0f5;
+    padding: 25px;
+    border-radius: 20px;
+    width: 85%;
+    max-width: 400px;
+    text-align: left;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+.letter-box h2{
+    color: #e63973;
+    text-align: center;
+}
+
+.letter-box button{
+    display: block;
+    margin: 0 auto;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 20px;
+    background: #ff7aa2;
+    color: white;
+    cursor: pointer;
+}

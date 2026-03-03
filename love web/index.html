@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Be My Valentine 🌹❤</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body> 
+              
+   <div class="love-bg">
+    <span>❤</span>
+    <span>💕</span>
+    <span>💓</span>
+    <span>💖</span>
+    <span>💕</span>
+    <span>💓</span>
+    <span>💓</span>
+    <span>❤</span>
+    <span>💖</span>
+    <span>🧡</span>
+   </div>
+
+
+       <div class="page active" id="page1">
+        <h1>Hey there,</h1>
+        <h2>Will you be my Valentine?</h2>
+
+        <button class="btn yes" onclick="sayYes()">Yes of coure</button>
+        <button class="btn no" onclick="sayNo()">No thank you</button>
+
+        <p class="error" id="errorMsg"></p>
+       </div>
+
+       <div class="page" id="page2">
+        <h1>Yay, you said yes!</h1>
+        <p class="small">I made all this for you hehe</p>
+
+        <div class="gifts">
+          <div class="gift" onclick="openGift()">Gift1</div>
+          <div class="gift" onclick="openGift()">Gift2</div>
+          <div class="gift" onclick="openGift()">Gift3</div>
+        </div>
+       </div>
+        
+       <div class="page" id="page3">
+        <h1>Your Rose Bouquet 🌹</h1>
+      
+
+
+        <div class="rose-container">
+          <img src="images/rose.png" alt="Rose Bouquet">
+        </div>
+
+        <p class="scroll-text">Scroll down 💌 than Click Me💟</p>
+
+        <div class="love-btn" onclick="openLetter()">💟
+        <p>Click me</p>
+       </div>
+
+        
+        <div class="message-box">I will always love you, no matter what💕</div>
+        <div class="message-box">you are my sefe place🥺💕</div>
+        <div class="message-box">you will forever be my only option💕</div>
+        <div class="message-box">Every day with you is my only option💖💓</div>
+        <div class="message-box">I can't imagine a life without you💖😘💕</div>
+        <div class="message-box">Thank you for choosing me, always🤗🌹💕</div>
+       </div>
+       
+
+       
+
+       <div class="letter-overlay" id="letter">
+        <div class="letter-box">
+          <h2>To the Love of my life,💕💞</h2>
+
+          <p>
+            You make my life so meaningful and I am so lucky to have you 
+            as my Valentine this year. I love you wholeheartedly and i can't wait 
+            to continue loving you for the rest my life.
+            I LOVE YOU OBIM💓💖💗
+          </p>
+
+          <P>
+            I know i tell you this every day but you are literally the most handsome guy
+            i know💕
+          </P>
+
+          <strong>Always, Forever❤💗💖</strong>
+
+          <br><br>
+          <button onclick="closeLetter()">Close</button>
+        </div>
+       </div>
+       
+
+  <script src="script.js"></script> 
+</body>
+</html>
